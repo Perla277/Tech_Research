@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7f5">
+    <meta name="description" content="An evidence-led guide to infusion pumps and drug delivery systems: how they work, where they fit, and the safety principles behind them.">
+    <title>FlowState — Infusion & Drug Delivery Research</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="FlowState home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>flowstate<span class="brand-period">.</span></span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">
+        <span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#history">History</a>
+        <a href="#mechanism">How it works</a>
+        <a href="#systems">Systems</a>
+        <a href="#delivery">Delivery routes</a>
+        <a href="#safety">Safety</a>
+        <a href="#research">Research desk</a>
+      </nav>
+      <a class="header-link" href="#sources">Explore sources <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse-dot"></span> A VISUAL FIELD GUIDE / FOLLOW THE FLOW</div>
+          <h1>A pump sets a rate.<br><span>The dose is a journey.</span></h1>
+          <p class="hero-intro">From gravity-fed flow to sensor-linked delivery, follow what happens between a programmed setting and the therapy that reaches a patient.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#history">Start the journey <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#live-lab-title">Explore the live model <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta"><span class="meta-line"></span> HISTORY <span class="meta-separator">/</span> MECHANISM <span class="meta-separator">/</span> SAFETY</div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-visual-top"><span>THE DELIVERY SYSTEM</span><span>DEVICE → FLUID → PATIENT</span></div>
+          <svg class="hero-art" viewBox="0 0 760 500" role="img" aria-labelledby="hero-art-title hero-art-description">
+            <title id="hero-art-title">Follow an infusion from reservoir to patient</title>
+            <desc id="hero-art-description">An original illustration of an infusion bag, pump, sensor, and patient connected by a glowing fluid path.</desc>
+            <defs>
+              <radialGradient id="hero-aura"><stop offset="0" stop-color="#486e4e" stop-opacity=".65"/><stop offset="1" stop-color="#213b2d" stop-opacity="0"/></radialGradient>
+              <linearGradient id="hero-bag-fluid" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#d5f09b"/><stop offset="1" stop-color="#74bd91"/></linearGradient>
+              <linearGradient id="hero-device" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#f8faf5"/><stop offset="1" stop-color="#b9cbbd"/></linearGradient>
+              <filter id="hero-shadow" x="-35%" y="-35%" width="170%" height="180%"><feDropShadow dx="0" dy="18" stdDeviation="13" flood-color="#071710" flood-opacity=".5"/></filter>
+            </defs>
+            <circle cx="382" cy="248" r="220" fill="url(#hero-aura)"/>
+            <circle class="hero-orbit" cx="382" cy="248" r="204"/>
+            <circle class="hero-orbit hero-orbit-dash" cx="382" cy="248" r="172"/>
+            <path class="hero-flow-halo" d="M142 238V267H652"/>
+            <path class="hero-flow-line" d="M142 238V267H652"/>
+            <g class="hero-art-part hero-art-reservoir">
+              <path d="M102 91h34l-4 15h-26z" fill="#87b594"/>
+              <rect x="76" y="106" width="86" height="132" rx="18" fill="#eaf3ea" fill-opacity=".98" stroke="#b2cfb7" stroke-width="2"/>
+              <path d="M78 169c21-9 43 9 82 0v48c0 11-7 19-17 19H95c-10 0-17-8-17-19z" fill="url(#hero-bag-fluid)"/>
+              <path d="M95 136h24m-24 13h18" stroke="#90b69a" stroke-width="2" stroke-linecap="round"/>
+              <text class="hero-art-label" x="119" y="277" text-anchor="middle">RESERVOIR</text>
+            </g>
+            <g class="hero-art-part hero-art-pump" filter="url(#hero-shadow)">
+              <rect x="264" y="157" width="180" height="208" rx="23" fill="url(#hero-device)" stroke="#d4e0d5" stroke-width="2"/>
+              <rect x="284" y="181" width="140" height="62" rx="9" fill="#dbe9dc" stroke="#aac4ae" stroke-width="2"/>
+              <text x="301" y="204" class="hero-screen-label">PROGRAMMED RATE</text>
+              <path d="M301 221h39m13 0h46" stroke="#4d7657" stroke-width="3" stroke-linecap="round"/>
+              <rect x="282" y="253" width="144" height="48" rx="8" fill="#f3f6f1" stroke="#acbfb0" stroke-width="2"/>
+              <circle cx="324" cy="277" r="13" fill="#c5d9c8" stroke="#88a98c" stroke-width="2"/>
+              <circle cx="324" cy="277" r="4" fill="#5b8966"/>
+              <circle cx="369" cy="277" r="13" fill="#c5d9c8" stroke="#88a98c" stroke-width="2"/>
+              <circle cx="369" cy="277" r="4" fill="#5b8966"/>
+              <circle cx="405" cy="333" r="6" fill="#70a779"/>
+              <text x="354" y="390" class="hero-art-label" text-anchor="middle">PUMP / ACTUATION</text>
+            </g>
+            <g class="hero-art-part hero-art-sensor">
+              <rect x="485" y="243" width="68" height="48" rx="16" fill="#294237" stroke="#a2c2a8" stroke-width="2"/>
+              <circle cx="519" cy="267" r="9" fill="#c6f17a"/>
+              <path d="M498 267h42" stroke="#d8e8d7" stroke-width="2" stroke-linecap="round"/>
+              <text class="hero-art-label" x="519" y="314" text-anchor="middle">SENSING</text>
+            </g>
+            <g class="hero-art-part hero-art-patient">
+              <circle cx="674" cy="208" r="29" fill="#a5c5a9"/>
+              <path d="M630 323c4-43 20-67 44-67s40 24 44 67" fill="#759b7e" stroke="#b9d1bb" stroke-width="2"/>
+              <path d="M652 276h-14" stroke="#a5c5a9" stroke-width="6" stroke-linecap="round"/>
+              <text class="hero-art-label" x="674" y="347" text-anchor="middle">PATIENT</text>
+            </g>
+            <circle class="hero-flow-particle" r="6"><animateMotion dur="5s" repeatCount="indefinite" path="M142 238V267H652"/></circle>
+            <circle class="hero-flow-particle hero-particle-small" r="3.5"><animateMotion begin="-2.5s" dur="5s" repeatCount="indefinite" path="M142 238V267H652"/></circle>
+            <text class="hero-art-note" x="378" y="449" text-anchor="middle">THE PROGRAMMED RATE IS ONLY ONE PART OF THE STORY</text>
+          </svg>
+          <div class="hero-visual-bottom"><span><i></i> FLOW / 01</span><a href="#mechanism">SCROLL TO TRACE THE PATH <span aria-hidden="true">↓</span></a></div>
+        </div>
+      </section>
+
+      <section class="intro-strip" aria-label="About this guide">
+        <p>Core idea: a pump is a <strong>measurement-and-actuation system</strong>—not a guarantee of drug delivered.</p>
+        <a href="#mechanism">See how delivery works <span aria-hidden="true">→</span></a>
+      </section>
+
+      <section class="history-section" id="history">
+        <div class="history-heading">
+          <div>
+            <div class="eyebrow section-eyebrow">01 / A SHORT HISTORY</div>
+            <h2>From gravity<br>to feedback.</h2>
+          </div>
+          <p>Each generation made delivery more controllable—and moved the question from “what is set?” toward “what is actually sensed and delivered?” Select a moment to follow that change.</p>
+        </div>
+        <div class="history-layout">
+          <div class="timeline" role="group" aria-label="Infusion pump history">
+            <button class="timeline-step is-active" type="button" data-era="gravity" aria-pressed="true" aria-controls="history-panel"><span class="timeline-marker"></span><span class="timeline-date">BEFORE ELECTRONIC PUMPS</span><strong>Gravity &amp; manual control</strong></button>
+            <button class="timeline-step" type="button" data-era="early" aria-pressed="false" aria-controls="history-panel"><span class="timeline-marker"></span><span class="timeline-date">1960s → 1980s</span><strong>Metering becomes portable</strong></button>
+            <button class="timeline-step" type="button" data-era="digital" aria-pressed="false" aria-controls="history-panel"><span class="timeline-marker"></span><span class="timeline-date">2013 MILESTONE</span><strong>Interfaces evolve</strong></button>
+            <button class="timeline-step" type="button" data-era="feedback" aria-pressed="false" aria-controls="history-panel"><span class="timeline-marker"></span><span class="timeline-date">SENSOR-LINKED ERA</span><strong>Delivery responds to data</strong></button>
+          </div>
+          <article class="history-panel" id="history-panel" aria-live="polite">
+            <div class="history-panel-top"><span class="history-kicker">THE STORY SO FAR</span><span class="history-count" id="history-count">01 / 04</span></div>
+            <h3 id="history-title">Control begins with the line.</h3>
+            <p id="history-copy">Gravity and manual flow adjustment make the delivery path visible, but flow can vary with setup and conditions. The pump changes the method of control; it does not remove the need to understand the full fluid pathway.</p>
+            <div class="history-takeaway"><span aria-hidden="true">↳</span><p id="history-takeaway">The first control loop is human: observe, adjust, and check.</p></div>
+            <p class="history-source">History context: Scalise, <cite>Infusion Pumps – Drug Delivery Systems</cite> (course lecture, AY 2015–2016). See <a href="#sources">source note</a>.</p>
+          </article>
+        </div>
+        <div class="history-progress" aria-hidden="true"><span id="history-progress"></span></div>
+      </section>
+
+      <section class="mechanism-section" id="mechanism">
+        <div class="mechanism-heading">
+          <div>
+            <div class="eyebrow">02 / INSIDE THE DELIVERY SYSTEM</div>
+            <h2>A command is not<br>the same as delivery.</h2>
+          </div>
+          <p>Follow the story as you scroll. The illustration stays with you while each chapter reveals another part of the system.</p>
+        </div>
+        <div class="scrolly-layout">
+          <div class="scroll-chapters">
+            <article class="scroll-chapter is-current" data-story-stage="reservoir">
+              <span class="chapter-number">01 / PRODUCT</span>
+              <h3>It starts with what is prepared.</h3>
+              <p>The reservoir holds a specific therapy and concentration. The pump moves fluid; it does not decide what medicine is in that fluid.</p>
+              <span class="chapter-cue">Follow the line <span aria-hidden="true">↓</span></span>
+            </article>
+            <article class="scroll-chapter" data-story-stage="metering">
+              <span class="chapter-number">02 / ACTUATION</span>
+              <h3>A motor turns a setting into motion.</h3>
+              <p>A pump mechanism displaces fluid. The display expresses a command to the device—not an independent reading at the patient end.</p>
+              <span class="chapter-cue">The mechanism moves fluid <span aria-hidden="true">↓</span></span>
+            </article>
+            <article class="scroll-chapter" data-story-stage="sensing">
+              <span class="chapter-number">03 / SENSING</span>
+              <h3>Instruments see part of the picture.</h3>
+              <p>Sensors and alarms can monitor particular device conditions. Their signals help detect some problems, but they do not directly measure every part of drug delivery.</p>
+              <span class="chapter-cue">Signals are evidence, not the whole story <span aria-hidden="true">↓</span></span>
+            </article>
+            <article class="scroll-chapter" data-story-stage="line">
+              <span class="chapter-number">04 / FLUID PATH</span>
+              <h3>The tubing is part of the instrument.</h3>
+              <p>Connections, tubing, and setup sit between the pump and patient. A pump’s programmed rate alone cannot describe everything happening along that path.</p>
+              <span class="chapter-cue">The line connects device to patient <span aria-hidden="true">↓</span></span>
+            </article>
+            <article class="scroll-chapter" data-story-stage="patient">
+              <span class="chapter-number">05 / OUTCOME</span>
+              <h3>What matters is what arrives.</h3>
+              <p>The clinically relevant question is drug delivered over time. That depends on the product concentration and fluid flow that actually reaches the patient—not only the value programmed into the pump.</p>
+              <span class="chapter-cue">Keep the full system in view <span aria-hidden="true">↗</span></span>
+            </article>
+          </div>
+          <aside class="scrolly-visual" aria-label="Interactive infusion system illustration">
+            <div class="visual-frame" id="scrolly-visual-frame">
+              <div class="visual-frame-top"><span id="visual-status">01 / PRODUCT</span><span class="visual-path-state" id="visual-path-state">PATH OPEN</span><span class="visual-live"><i></i> SCROLL-TRACKED</span></div>
+              <svg class="delivery-art" viewBox="0 0 800 360" role="img" aria-labelledby="delivery-art-title delivery-art-description">
+                <title id="delivery-art-title">A conceptual infusion delivery system</title>
+                <desc id="delivery-art-description">An IV bag connects through a pump and a sensor along tubing to a patient. The highlighted component follows the selected story stage.</desc>
+                <defs>
+                  <linearGradient id="bag-fluid-gradient" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#bfe7c2"/><stop offset="1" stop-color="#79b98c"/></linearGradient>
+                  <linearGradient id="pump-gradient" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#f8faf8"/><stop offset="1" stop-color="#cad8cf"/></linearGradient>
+                  <filter id="soft-shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#071710" flood-opacity=".28"/></filter>
+                </defs>
+                <path class="art-tube-glow" d="M143 197 H656"/>
+                <path class="art-tube" d="M143 197 H656"/>
+                <path class="art-tube-inner" d="M143 197 H656"/>
+                <g class="diagram-component is-active" data-component="reservoir">
+                  <path d="M83 74h42l-4 14h-34z" fill="#9bc1a1"/>
+                  <rect x="64" y="88" width="80" height="112" rx="15" fill="#edf6ee" fill-opacity=".92" stroke="#abd0b2" stroke-width="2"/>
+                  <path d="M66 150c20-8 39 8 76 0v34c0 8-7 14-15 14H81c-8 0-15-6-15-14z" fill="url(#bag-fluid-gradient)" opacity=".95"/>
+                  <path d="M83 118h21m-21 12h16" stroke="#8caf91" stroke-width="2" stroke-linecap="round"/>
+                  <text x="104" y="235" text-anchor="middle" class="art-label">RESERVOIR</text>
+                </g>
+                <g class="diagram-component" data-component="metering" filter="url(#soft-shadow)">
+                  <rect x="238" y="101" width="168" height="157" rx="16" fill="url(#pump-gradient)" stroke="#adc1b2" stroke-width="2"/>
+                  <rect x="260" y="120" width="124" height="43" rx="6" fill="#dcebe0" stroke="#b3c9b8"/>
+                  <path d="M275 145h36m10 0h44" stroke="#678c70" stroke-width="3" stroke-linecap="round"/>
+                  <rect x="256" y="180" width="130" height="35" rx="6" fill="#f3f7f3" stroke="#a8bfad" stroke-width="2"/>
+                  <circle cx="298" cy="197" r="13" fill="#c6d9ca" stroke="#789b7e" stroke-width="2"/>
+                  <circle cx="298" cy="197" r="4" fill="#5c8766"/>
+                  <circle cx="342" cy="197" r="13" fill="#c6d9ca" stroke="#789b7e" stroke-width="2"/>
+                  <circle cx="342" cy="197" r="4" fill="#5c8766"/>
+                  <circle cx="372" cy="235" r="5" fill="#78a77e"/>
+                  <text x="322" y="283" text-anchor="middle" class="art-label">PUMP / ACTUATOR</text>
+                </g>
+                <g class="diagram-component" data-component="sensing">
+                  <rect x="455" y="173" width="72" height="48" rx="15" fill="#294237" stroke="#96b69d" stroke-width="2"/>
+                  <path d="M470 197h42" stroke="#b9d7bd" stroke-width="3" stroke-linecap="round"/>
+                  <circle cx="491" cy="197" r="8" fill="#c6f17a" opacity=".92"/>
+                  <text x="491" y="246" text-anchor="middle" class="art-label">SENSOR</text>
+                </g>
+                <g class="diagram-component" data-component="line">
+                  <path d="M535 197h59" stroke="#95b99b" stroke-width="5" stroke-linecap="round"/>
+                  <path d="M545 184v26m12-26v26" stroke="#d7a971" stroke-width="3" stroke-linecap="round" opacity=".9"/>
+                  <text x="564" y="235" text-anchor="middle" class="art-label">FLUID PATH</text>
+                </g>
+                <g class="diagram-component" data-component="patient">
+                  <circle cx="684" cy="143" r="24" fill="#c7d8cb"/>
+                  <path d="M646 218c3-29 17-44 38-44s35 15 38 44" fill="#9fbea5" stroke="#b9d1bd" stroke-width="2"/>
+                  <path d="M656 197h-12" stroke="#9fbea5" stroke-width="5" stroke-linecap="round"/>
+                  <text x="684" y="249" text-anchor="middle" class="art-label">PATIENT</text>
+                </g>
+                <circle class="flow-particle particle-one" r="5"><animateMotion id="flow-animation-one" dur="4s" repeatCount="indefinite" path="M143 197 H656"/></circle>
+                <circle class="flow-particle particle-two" r="3"><animateMotion id="flow-animation-two" begin="-2s" dur="4s" repeatCount="indefinite" path="M143 197 H656"/></circle>
+                <g id="pinch-symbol" aria-hidden="true">
+                  <path d="M575 176l15 18-15 3zm30 0l-15 18 15 3z" fill="#f0ad6b"/>
+                  <circle cx="590" cy="199" r="3" fill="#f0ad6b"/>
+                </g>
+              </svg>
+              <div class="flow-stages" role="group" aria-label="Jump to a delivery stage">
+                <button class="flow-stage is-active" type="button" data-stage="reservoir" aria-pressed="true" aria-controls="stage-panel"><span class="stage-icon reservoir-icon" aria-hidden="true">01</span><span>Product</span></button>
+                <button class="flow-stage" type="button" data-stage="metering" aria-pressed="false" aria-controls="stage-panel"><span class="stage-icon metering-icon" aria-hidden="true">02</span><span>Pump</span></button>
+                <button class="flow-stage" type="button" data-stage="sensing" aria-pressed="false" aria-controls="stage-panel"><span class="stage-icon sensing-icon" aria-hidden="true">03</span><span>Sensor</span></button>
+                <button class="flow-stage" type="button" data-stage="line" aria-pressed="false" aria-controls="stage-panel"><span class="stage-icon line-icon" aria-hidden="true">04</span><span>Line</span></button>
+                <button class="flow-stage" type="button" data-stage="patient" aria-pressed="false" aria-controls="stage-panel"><span class="stage-icon patient-icon" aria-hidden="true">05</span><span>Patient</span></button>
+              </div>
+              <article class="stage-panel" id="stage-panel" aria-live="polite">
+                <span class="stage-panel-label" id="stage-label">01 / PRODUCT</span>
+                <h3 id="stage-title">What is in the reservoir?</h3>
+                <p id="stage-copy">The prepared solution and its concentration define what the delivery system can move. A pump controls fluid movement; it does not determine the medicine’s concentration.</p>
+                <div class="stage-insight"><span class="insight-mark" aria-hidden="true">↗</span><p id="stage-insight">Start with the product and the intended route—not the display.</p></div>
+              </article>
+            </div>
+            <p class="visual-caption">ORIGINAL VECTOR ILLUSTRATION / CONCEPTUAL SYSTEM, NOT TO SCALE</p>
+          </aside>
+        </div>
+
+        <section class="live-lab" aria-labelledby="live-lab-title">
+          <div class="live-lab-copy">
+            <div class="live-label"><span></span> INTERACTIVE MODEL / NO CLINICAL UNITS</div>
+            <h3 id="live-lab-title">Change the path.<br>Watch the picture change.</h3>
+            <p>This intentionally simple illustration separates a steady programmed command from an interrupted fluid path. It does not simulate a real pump, alarm, or patient.</p>
+            <label class="range-label" for="path-interruption">Illustrative line interruption <output id="path-state" for="path-interruption">Path open</output></label>
+            <input id="path-interruption" type="range" min="0" max="100" value="0" step="1" aria-describedby="model-caveat">
+            <div class="range-ends" aria-hidden="true"><span>OPEN PATH</span><span>INTERRUPTED</span></div>
+            <p class="model-caveat" id="model-caveat">Conceptual only. Real delivery and alarm behavior vary by device, tubing, setup, and fault response; this is not a performance or clinical simulator.</p>
+          </div>
+          <figure class="live-chart">
+            <div class="chart-heading"><span>COMMAND VS. ILLUSTRATIVE DELIVERY</span><span class="chart-live"><i></i> UPDATING</span></div>
+            <div class="chart-legend"><span><i class="legend-command"></i> Programmed command</span><span><i class="legend-flow"></i> Illustrative delivery</span></div>
+            <svg id="delivery-chart" viewBox="0 0 560 250" role="img" aria-labelledby="chart-title chart-description">
+              <title id="chart-title">Conceptual comparison of programmed command and illustrative fluid delivery</title>
+              <desc id="chart-description">The command remains steady. Move the interruption slider to lower the illustrative delivered-flow line. This is not a clinical simulator.</desc>
+              <path class="chart-grid" d="M62 50H530M62 100H530M62 150H530M62 200H530"/>
+              <path class="chart-axis" d="M62 34V201H530"/>
+              <text class="chart-axis-label" x="62" y="224">TIME / CONCEPTUAL</text>
+              <text class="chart-axis-label chart-y-label" x="18" y="35" transform="rotate(-90 18 35)">RELATIVE FLOW</text>
+              <path id="command-line" class="chart-command" d="M62 58H530"/>
+              <path id="illustrative-area" class="chart-area" d="M62 58H530V200H62Z"/>
+              <path id="illustrative-delivery" class="chart-delivery" d="M62 58H530"/>
+            </svg>
+            <figcaption>Conceptual relationship only. No real device data or clinical units.</figcaption>
+          </figure>
+        </section>
+        <div class="delivery-equation">
+          <span class="equation-label">THE MEASURAND THAT MATTERS</span>
+          <p><strong>Drug mass flow</strong> = concentration × <strong>fluid flow delivered</strong></p>
+          <span class="equation-note">The programmed rate is a setpoint. It is not, on its own, a direct measurement of drug reaching the patient.</span>
+        </div>
+        <p class="mechanism-source">Research framing from the supplied project brief; component and control concepts are introduced in Scalise, <cite>Infusion Pumps – Drug Delivery Systems</cite>. This is a conceptual model, not a device performance specification.</p>
+      </section>
+
+      <section class="section systems-section" id="systems">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow section-eyebrow">03 / DEVICE LANDSCAPE</div>
+            <h2>Meet the pump family.</h2>
+          </div>
+          <p>Different mechanisms answer different delivery needs. Start with the form factor, then explore how each fits into a broader therapy system.</p>
+        </div>
+        <div class="system-controls">
+          <label class="search-box">
+            <span class="search-icon" aria-hidden="true">⌕</span>
+            <span class="visually-hidden">Search device types</span>
+            <input id="system-search" type="search" placeholder="Search device types…" autocomplete="off">
+            <kbd>/</kbd>
+          </label>
+          <div class="filter-group" role="group" aria-label="Filter device types">
+            <button class="filter-button is-active" data-filter="all" aria-pressed="true">All systems <span>06</span></button>
+            <button class="filter-button" data-filter="external" aria-pressed="false">External</button>
+            <button class="filter-button" data-filter="wearable" aria-pressed="false">Portable / wearable</button>
+          </div>
+        </div>
+        <div class="system-grid" id="system-grid">
+          <article class="system-card" data-category="external" data-search="large-volume volumetric pump hospital fluids primary infusion">
+            <div class="card-topline"><span class="card-index">01</span><span class="tag">EXTERNAL</span></div>
+            <div class="device-illustration large-volume" aria-hidden="true"><div class="device-screen"></div><div class="device-button"></div><div class="device-slot"></div></div>
+            <h3>Large-volume</h3>
+            <p>Moves fluid from a bag or container through administration tubing. Often used where a programmed rate or volume is needed.</p>
+            <div class="card-footer"><span>MECHANISM</span><strong>Peristaltic / cassette</strong></div>
+          </article>
+          <article class="system-card" data-category="external" data-search="syringe pump small precise low flow rates medication">
+            <div class="card-topline"><span class="card-index">02</span><span class="tag">EXTERNAL</span></div>
+            <div class="device-illustration syringe" aria-hidden="true"><div class="syringe-barrel"></div><div class="syringe-plunger"></div><div class="syringe-base"></div><div class="syringe-screen"></div></div>
+            <h3>Syringe</h3>
+            <p>Uses a motor-driven plunger to deliver fluid from a syringe. Commonly selected when small volumes or low flow rates are relevant.</p>
+            <div class="card-footer"><span>MECHANISM</span><strong>Driven plunger</strong></div>
+          </article>
+          <article class="system-card" data-category="external" data-search="patient-controlled analgesia PCA pain relief demand dose lockout">
+            <div class="card-topline"><span class="card-index">03</span><span class="tag">EXTERNAL</span></div>
+            <div class="device-illustration pca" aria-hidden="true"><div class="pca-body"><div class="pca-screen"></div><div class="pca-key"></div><div class="pca-key"></div><div class="pca-key"></div></div><div class="pca-cord"></div></div>
+            <h3>Patient-controlled analgesia</h3>
+            <p>Allows a patient to request a programmed dose of pain medicine, subject to settings such as a lockout interval.</p>
+            <div class="card-footer"><span>DESIGN FOCUS</span><strong>Patient interface</strong></div>
+          </article>
+          <article class="system-card" data-category="wearable" data-search="ambulatory wearable portable infusion pump home care continuous">
+            <div class="card-topline"><span class="card-index">04</span><span class="tag tag-green">PORTABLE</span></div>
+            <div class="device-illustration ambulatory" aria-hidden="true"><div class="amb-screen"></div><div class="amb-button"></div><div class="amb-clip"></div></div>
+            <h3>Ambulatory</h3>
+            <p>Designed for mobility beyond the bedside. Portability brings new considerations for power, protection, setup, and monitoring.</p>
+            <div class="card-footer"><span>DESIGN FOCUS</span><strong>Mobility + usability</strong></div>
+          </article>
+          <article class="system-card" data-category="wearable" data-search="insulin pump wearable subcutaneous basal bolus diabetes">
+            <div class="card-topline"><span class="card-index">05</span><span class="tag tag-green">WEARABLE</span></div>
+            <div class="device-illustration insulin" aria-hidden="true"><div class="insulin-screen"></div><div class="insulin-disc"></div><div class="insulin-tab"></div></div>
+            <h3>Insulin</h3>
+            <p>Delivers insulin subcutaneously. Systems range from pump-and-tubing designs to patch pumps; some interact with glucose sensors.</p>
+            <div class="card-footer"><span>DESIGN FOCUS</span><strong>Therapy integration</strong></div>
+          </article>
+          <article class="system-card" data-category="external" data-search="enteral feeding pump nutrition feeding tube enteral">
+            <div class="card-topline"><span class="card-index">06</span><span class="tag">EXTERNAL</span></div>
+            <div class="device-illustration enteral" aria-hidden="true"><div class="ent-screen"></div><div class="ent-line"></div><div class="ent-key"></div><div class="ent-key"></div></div>
+            <h3>Enteral feeding</h3>
+            <p>Delivers liquid nutrition through an enteral feeding set. Connection design and clear differentiation from IV equipment matter.</p>
+            <div class="card-footer"><span>DELIVERY ROUTE</span><strong>Enteral</strong></div>
+          </article>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>No device types match that search. Try another term or clear the filter.</p>
+        <div class="section-footnote"><span class="footnote-marker">i</span> Examples are descriptive, not device recommendations. Equipment capabilities vary by model and intended use. <a href="#sources">FDA overview ↗</a></div>
+      </section>
+
+      <section class="routes-section" id="delivery">
+        <div class="routes-header">
+          <div class="eyebrow section-eyebrow">04 / DELIVERY ROUTES</div>
+          <h2>One goal. Many pathways.</h2>
+          <p>A delivery system is the route plus the product, the device (when used), and the surrounding care process.</p>
+        </div>
+        <div class="route-list">
+          <article class="route-row">
+            <span class="route-number">01</span><div class="route-icon route-iv" aria-hidden="true"><span></span><i></i></div>
+            <div class="route-copy"><h3>Intravenous</h3><p>Into a vein</p></div>
+            <p class="route-detail">Rapid access to systemic circulation; may use infusion pumps, gravity administration, or other methods depending on therapy.</p>
+            <span class="route-type">INFUSION</span>
+          </article>
+          <article class="route-row">
+            <span class="route-number">02</span><div class="route-icon route-skin" aria-hidden="true"><span></span><i></i></div>
+            <div class="route-copy"><h3>Subcutaneous</h3><p>Into tissue under the skin</p></div>
+            <p class="route-detail">Used by some injectables and wearable pumps, including insulin delivery systems.</p>
+            <span class="route-type">INJECTION / PUMP</span>
+          </article>
+          <article class="route-row">
+            <span class="route-number">03</span><div class="route-icon route-lung" aria-hidden="true"><span></span><i></i></div>
+            <div class="route-copy"><h3>Inhaled</h3><p>Through the respiratory tract</p></div>
+            <p class="route-detail">Inhalers and nebulizers create an aerosol or powder for delivery to the airways.</p>
+            <span class="route-type">INHALER / NEBULIZER</span>
+          </article>
+          <article class="route-row">
+            <span class="route-number">04</span><div class="route-icon route-patch" aria-hidden="true"><span></span><i></i></div>
+            <div class="route-copy"><h3>Transdermal</h3><p>Across the skin</p></div>
+            <p class="route-detail">Patches are formulated to deliver certain medicines through the skin over time.</p>
+            <span class="route-type">PATCH</span>
+          </article>
+          <article class="route-row">
+            <span class="route-number">05</span><div class="route-icon route-enteral" aria-hidden="true"><span></span><i></i></div>
+            <div class="route-copy"><h3>Enteral</h3><p>Through the digestive tract</p></div>
+            <p class="route-detail">Includes oral medicines and tube feeding; enteral pumps support delivery of liquid nutrition.</p>
+            <span class="route-type">ORAL / FEEDING</span>
+          </article>
+        </div>
+        <div class="routes-note"><span class="note-symbol">↗</span><p><strong>Route shapes the system.</strong> Formulation, intended site, dose pattern, patient needs, and usability all influence how a therapy is delivered.</p></div>
+      </section>
+
+      <section class="safety-section" id="safety">
+        <div class="safety-visual">
+          <div class="safety-ring ring-outer"></div><div class="safety-ring ring-inner"></div>
+          <div class="safety-center"><span class="shield-icon" aria-hidden="true">+</span><span>SAFETY<br>BY DESIGN</span></div>
+          <div class="safety-node node-one"><span>01</span><strong>Device</strong></div>
+          <div class="safety-node node-two"><span>02</span><strong>Software</strong></div>
+          <div class="safety-node node-three"><span>03</span><strong>Workflow</strong></div>
+          <div class="safety-node node-four"><span>04</span><strong>People</strong></div>
+        </div>
+        <div class="safety-copy">
+          <div class="eyebrow section-eyebrow">05 / RISK & RELIABILITY</div>
+          <h2>Safety lives<br>in the <span>whole system.</span></h2>
+          <p>Infusion pumps combine hardware, software, accessories, and user decisions. FDA notes that reported problems have included software defects, user-interface issues, and mechanical or electrical failures. A sensor alarm is an inference from what the device can observe—not proof of drug mass delivered.</p>
+          <div class="safety-principles">
+            <div><span class="principle-number">A</span><p><strong>Make errors harder</strong><br>Thoughtful interfaces, clear labeling, and compatible components can support safer use.</p></div>
+            <div><span class="principle-number">B</span><p><strong>Make risks visible</strong><br>Alarms and smart-pump limits can alert users to some conditions; they do not replace clinical judgment.</p></div>
+            <div><span class="principle-number">C</span><p><strong>Learn from the lifecycle</strong><br>Design, maintenance, training, incident reporting, and post-market monitoring all contribute.</p></div>
+          </div>
+          <a class="text-link" href="https://www.fda.gov/medical-devices/general-hospital-devices-and-supplies/infusion-pumps" target="_blank" rel="noopener noreferrer">Read FDA’s infusion pump overview <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="research-section" id="research">
+        <div class="research-top">
+          <div>
+            <div class="eyebrow section-eyebrow">06 / RESEARCH DESK</div>
+            <h2>Build your own<br>reading list.</h2>
+          </div>
+          <p>Start with regulator guidance, then follow the lifecycle: intended use, design, evaluation, and real-world safety signals.</p>
+        </div>
+        <div class="research-cards">
+          <a class="research-card" href="https://www.fda.gov/medical-devices/general-hospital-devices-and-supplies/infusion-pumps" target="_blank" rel="noopener noreferrer">
+            <span class="resource-type">FDA / DEVICE OVERVIEW</span><span class="resource-arrow" aria-hidden="true">↗</span>
+            <h3>Infusion pumps</h3><p>Device types, benefits, potential problems, and safety resources.</p><span class="resource-domain">fda.gov</span>
+          </a>
+          <a class="research-card" href="https://www.fda.gov/medical-devices/infusion-pumps/examples-reported-infusion-pump-problems" target="_blank" rel="noopener noreferrer">
+            <span class="resource-type">FDA / SAFETY</span><span class="resource-arrow" aria-hidden="true">↗</span>
+            <h3>Reported pump problems</h3><p>Examples of issues associated with external infusion pumps.</p><span class="resource-domain">fda.gov</span>
+          </a>
+          <a class="research-card" href="https://www.fda.gov/medical-devices/infusion-pumps/infusion-pump-improvement-initiative" target="_blank" rel="noopener noreferrer">
+            <span class="resource-type">FDA / INITIATIVE</span><span class="resource-arrow" aria-hidden="true">↗</span>
+            <h3>Improvement initiative</h3><p>FDA’s work to improve infusion pump safety and device performance.</p><span class="resource-domain">fda.gov</span>
+          </a>
+          <a class="research-card" href="https://www.fda.gov/medical-devices/device-advice-comprehensive-regulatory-assistance" target="_blank" rel="noopener noreferrer">
+            <span class="resource-type">FDA / REGULATORY</span><span class="resource-arrow" aria-hidden="true">↗</span>
+            <h3>Device advice</h3><p>FDA information on medical device regulation and lifecycle responsibilities.</p><span class="resource-domain">fda.gov</span>
+          </a>
+        </div>
+        <div class="research-bottom" id="sources"><span class="source-count">SOURCES / SCOPE</span><p>Historical and foundational device concepts draw on Scalise, <cite>Infusion Pumps – Drug Delivery Systems</cite> (AY 2015–2016), the course lecture supplied for this project. The measurement-and-actuation argument follows the supplied <cite>Infusion Pumps Project</cite> brief. FDA links provide regulatory and safety context; its overview page states content current as of August 22, 2018, so check FDA for newer guidance. IEC tolerance tables and unverified manufacturer specifications are intentionally omitted. This site is educational and is not medical advice.</p></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span>flowstate<span class="brand-period">.</span></span></a>
+      <p>Understand the system behind every delivery.</p>
+      <div class="footer-right"><span>RESEARCH & LEARNING</span><a href="#top">BACK TO TOP ↑</a></div>
+    </footer>
+  </body>
+</html>
